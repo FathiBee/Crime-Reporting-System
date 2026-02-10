@@ -1,0 +1,91 @@
+body {
+	margin: 0;
+	padding: 0;
+	font-family: sans-serif;
+	background: linear-gradient(to top, rgba(0, 0, 10), rgba(0, 0, 0, 10)), url(image.jpg);
+	background-size: cover;
+} 
+.main{
+    width: 100%;
+    background: linear-gradient(to top, rgba(0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(image.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 109vh;
+}
+
+
+form {
+    /* Center the form on the page */
+    margin: 0 auto;
+    width: 400px;
+    /* Form outline */
+    padding: 2em;
+    border: 1px solid #ccc;
+    border-radius: 1em;
+    margin-bottom: 300px;
+    margin-top: 400px;
+    top: 500px;
+  }
+  .main h1{
+    color: #fff;
+  }
+  
+  ul {
+    list-style: none;
+    padding: 20px;
+    margin: 0;
+    margin-bottom: 100px;
+  }
+  
+  form li + li {
+    margin-top: 50px;
+  }
+  
+  label {
+    /* Uniform size & alignment */
+    display: inline-block;
+    width: 80px;
+    text-align: right;
+    color: #fff;
+  }
+  
+  input,
+  textarea {
+    /* To make sure that all text fields have the same font settings
+       By default, textareas have a monospace font */
+    font: 1em sans-serif;
+  
+    /* Uniform text field size */
+    width: 300px;
+    box-sizing: border-box;
+  
+    /* Match form field borders */
+    border: 1px solid #999;
+
+  }
+  
+  input:focus,
+  textarea:focus {
+    /* Additional highlight for focused elements */
+    border-color: #fff;
+  }
+  
+  textarea {
+    /* Align multiline text fields with their labels */
+    vertical-align: top;
+  
+    /* Provide space to type some text */
+    height: 5em;
+  }
+  
+  .button {
+    /* Align buttons with the text fields */
+    width: 390px;/* same size as the label elements */
+  }
+  
+  button {
+    /* This extra margin represent roughly the same space as the space
+       between the labels and their text fields */
+    margin-left: 0.5em;
+  }
+  
